@@ -14,6 +14,15 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 
+## [0.6.7] - 2026-12-17
+
+### Highlights
+- Attaching a large batch of images to a chat no longer freezes or crashes the app.
+
+### Fixes
+- Attaching a large number of images (100 or more) to a chat no longer freezes or crashes the app, and a chat left in that state opens normally again.
+- Image previews in the chat box and in conversations use a fraction of the memory they did, and a message with many images shows the first dozen with a "+N" tile to expand the rest.
+
 ## [0.6.6] - 2026-09-23
 
 ### Highlights
@@ -259,3 +268,4 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 [0.6.4]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.4
 [0.6.5]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.5
 [0.6.6]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.6
+[0.6.7]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.7

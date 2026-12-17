@@ -1,34 +1,32 @@
-version: 0.6.6
+version: 0.6.7
 files:
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.6/Kommandr-arm64.zip
-    sha512: 4vEDhr7U7ZK9kXWNBbK9fCFCOUlxRfdBlJEOQrZ/0xcSFpKcTZlYjvYqqSnJyrHuqu7u8Zk8qtLbGbwiLCiBSw==
-    size: 199995853
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.6/Kommandr-arm64.dmg
-    sha512: 0Ob3hUo1lNzgsBZ4m985C0ekdoVn4gGT6bLJLI0UMHt2jRka+n3DDc2WHSA4Fcq+P86VYmhklNic70yEixRn6Q==
-    size: 209628873
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.6/Kommandr-x64.zip
-    sha512: U4qNpcEzs9JFxDfPrVhxqyY+kc5PmeyNrhrPO0h2fkCPnDKFfNIuuPgRg27dsypocNbEH8Pezz0GjzYiy2krrg==
-    size: 208804910
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.6/Kommandr-x64.dmg
-    sha512: 8c4itJBA5MolmB6ftcs36qCWPaXxeKD8rrUUDfocm5vr9BEice8w91w+DaSHnfwFpM88jRPXEbn1EXu6IuyRwA==
-    size: 217655754
-path: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.6/Kommandr-arm64.zip
-sha512: 4vEDhr7U7ZK9kXWNBbK9fCFCOUlxRfdBlJEOQrZ/0xcSFpKcTZlYjvYqqSnJyrHuqu7u8Zk8qtLbGbwiLCiBSw==
-releaseDate: 2026-09-23T23:10:26.008Z
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.zip
+    sha512: xwkIcw8VOfLrC420DeV++SqEaKS+LY85001b99MFPnsIn4K4KwPeAq+TScgTNs+mCx/eOjrLhQkLJuTFFnQs2A==
+    size: 201765751
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.dmg
+    sha512: 14QVw5OmFSbol036Pi9bQgRPCO6SUhuuEdgxMUkYDzXqxPhiutkzpq85EIsrVft86kIpuk9seHEnsMIl7o++ew==
+    size: 210718488
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-x64.zip
+    sha512: 3XCW95hn9rnU4gEi0zplnmjwUj5uDHaft0Y6gz/g170d/yeZySCpKjyMs0mpj0lXTebsCJQaAhSrZZFJKb2ZCw==
+    size: 208819199
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-x64.dmg
+    sha512: H05McS1y+K8Tr4w5N63Gm4KwX/VzPHwf9PBk45lI/4A9+9ajMD4NEAVYsFo9KlpvCJ9bB2F+FlfwRUm3ZWdjEQ==
+    size: 217008376
+path: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.zip
+sha512: xwkIcw8VOfLrC420DeV++SqEaKS+LY85001b99MFPnsIn4K4KwPeAq+TScgTNs+mCx/eOjrLhQkLJuTFFnQs2A==
+releaseDate: 2026-12-17T20:53:49.161Z
 releaseNotes: >
   ### Highlights
 
-  - The native mobile companion restores unanswered questions when you return to
-  a chat or runner.
-
-  - Chat notifications on your phone open the exact conversation that needs your
-  attention.
+  - Attaching a large batch of images to a chat no longer freezes or crashes the
+  app.
 
 
   ### Fixes
 
-  - Questions waiting for a response reappear after the phone reconnects,
-  including questions from running tasks.
+  - Attaching a large number of images (100 or more) to a chat no longer freezes
+  or crashes the app, and a chat left in that state opens normally again.
 
-  - Mobile chat notifications retain the conversation they belong to, so opening
-  a notification does not switch to a different thread.
+  - Image previews in the chat box and in conversations use a fraction of the
+  memory they did, and a message with many images shows the first dozen with a
+  "+N" tile to expand the rest.
