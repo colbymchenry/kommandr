@@ -1,32 +1,32 @@
-version: 0.6.7
+version: 0.6.8
 files:
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.zip
-    sha512: xwkIcw8VOfLrC420DeV++SqEaKS+LY85001b99MFPnsIn4K4KwPeAq+TScgTNs+mCx/eOjrLhQkLJuTFFnQs2A==
-    size: 201765751
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.dmg
-    sha512: 14QVw5OmFSbol036Pi9bQgRPCO6SUhuuEdgxMUkYDzXqxPhiutkzpq85EIsrVft86kIpuk9seHEnsMIl7o++ew==
-    size: 210718488
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-x64.zip
-    sha512: 3XCW95hn9rnU4gEi0zplnmjwUj5uDHaft0Y6gz/g170d/yeZySCpKjyMs0mpj0lXTebsCJQaAhSrZZFJKb2ZCw==
-    size: 208819199
-  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-x64.dmg
-    sha512: H05McS1y+K8Tr4w5N63Gm4KwX/VzPHwf9PBk45lI/4A9+9ajMD4NEAVYsFo9KlpvCJ9bB2F+FlfwRUm3ZWdjEQ==
-    size: 217008376
-path: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.7/Kommandr-arm64.zip
-sha512: xwkIcw8VOfLrC420DeV++SqEaKS+LY85001b99MFPnsIn4K4KwPeAq+TScgTNs+mCx/eOjrLhQkLJuTFFnQs2A==
-releaseDate: 2026-12-17T20:53:49.161Z
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.8/Kommandr-arm64.zip
+    sha512: lpL9jYrgdKWlT8KZ8jTWXSo8lxTyxsDz8r9cYc/wZ+Bbu4UfH6ScJ9euLXC3q4Ec5mibX1L92595XD1f6gtkeg==
+    size: 201766692
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.8/Kommandr-arm64.dmg
+    sha512: zwRRRzeu4m9+QSpgQr8nTgrgXmxZ1CrkP6YxitCUjIJWQlKUCQ2rOlQyiDjg4PrqTZOJEkYMVjAKLlSYOoLSmg==
+    size: 210752751
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.8/Kommandr-x64.zip
+    sha512: bVsVv13HS2L0usXLuGKvPU0ZL4QIogp7Wcb4jRUFtyS1SRth6RvBGZbkDdjEJK0Bk/7Ke3EdfXI6TT/Ife6rNg==
+    size: 208820399
+  - url: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.8/Kommandr-x64.dmg
+    sha512: Rlc6dMkNDsG3dMViWrKncaafm6dx0icPv4WKiLn3IfRFIUGGjy02ACoRrM2YVk+nFYyM79AX8cQAEHCxNRbhBw==
+    size: 217046265
+path: https://github.com/colbymchenry/kommandr/releases/download/desktop-v0.6.8/Kommandr-arm64.zip
+sha512: lpL9jYrgdKWlT8KZ8jTWXSo8lxTyxsDz8r9cYc/wZ+Bbu4UfH6ScJ9euLXC3q4Ec5mibX1L92595XD1f6gtkeg==
+releaseDate: 2026-12-17T22:35:39.308Z
 releaseNotes: >
   ### Highlights
 
-  - Attaching a large batch of images to a chat no longer freezes or crashes the
-  app.
+  - A chat with a large batch of attached images stays usable: the conversation
+  and the message box no longer get pushed off screen.
 
 
   ### Fixes
 
-  - Attaching a large number of images (100 or more) to a chat no longer freezes
-  or crashes the app, and a chat left in that state opens normally again.
+  - With many images attached, the image tray above the message box now stays
+  two rows tall and scrolls, instead of growing until the conversation and the
+  message box are pushed out of view.
 
-  - Image previews in the chat box and in conversations use a fraction of the
-  memory they did, and a message with many images shows the first dozen with a
-  "+N" tile to expand the rest.
+  - A "Remove all" button clears every attached image (and its Image tags in the
+  message) in one click.

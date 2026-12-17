@@ -14,6 +14,15 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 
+## [0.6.8] - 2026-12-17
+
+### Highlights
+- A chat with a large batch of attached images stays usable: the conversation and the message box no longer get pushed off screen.
+
+### Fixes
+- With many images attached, the image tray above the message box now stays two rows tall and scrolls, instead of growing until the conversation and the message box are pushed out of view.
+- A "Remove all" button clears every attached image (and its Image tags in the message) in one click.
+
 ## [0.6.7] - 2026-12-17
 
 ### Highlights
@@ -269,3 +278,4 @@ and adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 [0.6.5]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.5
 [0.6.6]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.6
 [0.6.7]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.7
+[0.6.8]: https://github.com/colbymchenry/kommandr/releases/tag/desktop-v0.6.8
